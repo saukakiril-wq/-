@@ -1,0 +1,152 @@
+body{
+    margin: 0;
+    min-height: 100;
+    display: flex;
+    justify-content: center;
+    padding: 28px 16px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #123d68, #17649a);
+    color: white;
+}
+
+
+.page{
+    width: min(100%,400px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+
+}
+
+.form-card{
+    width: min(100%,400px);
+    padding: 25px 28px;
+    text-align: center;
+    border: 3px solid #ffdf27;
+    border-radius: 17px;
+    background: #267ebe;
+}
+h1{
+    color: #ffe32d;
+    font-size: 28px;
+}
+.subtitle{
+    margin-bottom: 20px;
+}
+form {
+
+display: flex;
+
+flex-direction: column;
+
+gap: 14px;
+
+}
+
+input {
+
+width: 100%;
+
+padding: 12px;
+
+border: none;
+
+border-radius: 9px;
+
+background: #f4f4f4;
+
+font-size: 16px;
+
+}
+
+button {
+
+align-self: center;
+
+padding: 12px 22px;
+
+border: none;
+
+border-radius: 9px;
+
+background: #f13d4c;
+
+color: white;
+
+font-size: 16px;
+
+font-weight: bold;
+
+cursor: pointer;
+
+}
+
+.postcard {
+
+width: min(100%, 460px);
+
+min-height: 330px;
+
+padding: 42px 30px;
+
+display: flex;
+
+flex-direction: column;
+
+justify-content: center;
+
+align-items: center;
+
+text-align: center;
+
+color: #687f99;
+
+background: white;
+
+border: 5px solid #ff5361;
+
+border-radius: 17px;
+
+box-shadow: 0 0 22px #ff5361;
+
+}
+
+.decorations {
+
+margin-bottom: 22px;
+
+font-size: 42px;
+
+}
+
+.postcard h2 {
+
+color: #df5364;
+
+font-size: 25px;
+
+}
+
+.postcard p {
+
+line-height: 1.5;
+
+font-size: 16px;
+
+}
+
+.wish {
+
+font-weight: bold;
+}
+
+
+
+
+
+
+
+
+;
+
